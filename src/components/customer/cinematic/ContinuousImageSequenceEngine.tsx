@@ -342,7 +342,7 @@ export const ContinuousImageSequenceEngine: React.FC<ContinuousImageSequenceEngi
       <div className="absolute inset-0 pointer-events-none z-20 shadow-[inset_0_0_100px_rgba(0,0,0,0.65)]" />
 
       {/* 4. CINEMATIC DIRECTOR CONTROLS & CHAPTER HUD (Interactive UI Overlay) */}
-      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 pointer-events-auto z-30 flex items-center gap-2 sm:gap-4 px-4 py-2.5 rounded-full bg-stone-950/70 backdrop-blur-xl border border-stone-800/80 shadow-2xl text-stone-200 transition-all duration-300">
+      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 pointer-events-auto z-30 flex items-center gap-2 sm:gap-4 px-4 py-2.5 rounded-full bg-stone-950/92 border border-stone-800/80 shadow-2xl text-stone-200 transition-all duration-300">
         {/* Play/Pause Auto-Tour Button */}
         <button
           type="button"

@@ -30,7 +30,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({ onProceedCheckout }) => 
       {/* Backdrop */}
       <div
         onClick={() => setIsCartOpen(false)}
-        className="absolute inset-0 bg-slate-900/60 backdrop-blur-xs transition-opacity"
+        className="absolute inset-0 bg-slate-900/92 transition-opacity"
       />
 
       <div className="fixed inset-y-0 right-0 max-w-full flex w-full sm:w-auto">

@@ -23,14 +23,22 @@ export const Navbar: React.FC = () => {
       setIsScrolledIntoStore(true);
       return;
     }
-    const handleScroll = () => {
-      // 4300px is cinematic scroll distance. Near the end (3600px), transition to light navbar
+    // Switch to the light header once the store section reaches the top (measured at most once per frame).
+    let frame = 0;
+    const check = () => {
+      frame = 0;
       const store = document.getElementById('store');
       setIsScrolledIntoStore(store ? store.getBoundingClientRect().top <= 90 : window.scrollY > 3600);
     };
-    handleScroll();
+    const handleScroll = () => {
+      if (!frame) frame = requestAnimationFrame(check);
+    };
+    check();
     window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      if (frame) cancelAnimationFrame(frame);
+    };
   }, [path]);
 
   const isTransparent = path === '/' && !isScrolledIntoStore;
@@ -91,7 +99,7 @@ export const Navbar: React.FC = () => {
   ];
 
   return (
-    <header className={`${isTransparent ? 'fixed top-0 left-0 right-0 z-40 bg-transparent' : 'sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-2xs'} transition-all duration-300`}>
+    <header className={`${isTransparent ? 'fixed top-0 left-0 right-0 z-40 bg-transparent' : 'sticky top-0 z-40 bg-white/95 border-b border-slate-200 shadow-2xs'} transition-all duration-300`}>
       {/* 1. Top Consumer Announcement Bar (Responsive, No Overflow) */}
       <div className={`${isTransparent ? 'bg-stone-950 text-amber-200/90' : ' bg-amber-950 text-slate-300'} px-3 sm:px-4 py-1.5 text-xs flex justify-between items-center overflow-hidden transition-colors`}>
         <div className="flex items-center gap-2 truncate">
@@ -133,7 +141,7 @@ export const Navbar: React.FC = () => {
       </div>
 
       {/* 2. Main Consumer Navigation Bar */}
-      <div className={`${isTransparent ? 'mt-2 sm:mt-3 w-[calc(100%-1rem)] sm:w-[calc(100%-1.5rem)] rounded-2xl bg-stone-950/75 backdrop-blur-md' : 'w-full'} max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-15 sm:h-18 flex items-center justify-between gap-2 sm:gap-4 transition-all duration-300`}>
+      <div className={`${isTransparent ? 'mt-2 sm:mt-3 w-[calc(100%-1rem)] sm:w-[calc(100%-1.5rem)] rounded-2xl bg-stone-950/92' : 'w-full'} max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-15 sm:h-18 flex items-center justify-between gap-2 sm:gap-4 transition-all duration-300`}>
         {/* Left: Mobile Menu Toggle + Brand Logo */}
         <div className="flex items-center gap-2 sm:gap-4 min-w-0">
           <button
@@ -304,7 +312,7 @@ export const Navbar: React.FC = () => {
             {/* Backdrop */}
             <div
               data-drawer-backdrop="true"
-              className="fixed inset-0 bg-slate-900/60 backdrop-blur-xs transition-opacity"
+              className="fixed inset-0 bg-slate-900/92 transition-opacity"
               onClick={() => setIsMobileMenuOpen(false)}
               aria-hidden="true"
             />

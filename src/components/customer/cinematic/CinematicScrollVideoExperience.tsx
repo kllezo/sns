@@ -125,6 +125,10 @@ export const CinematicScrollVideoExperience: React.FC<CinematicScrollVideoExperi
   const chapterRefs = useRef<(HTMLDivElement | null)[]>([]);
   // Poster stays on top until the video can actually paint frames (iOS shows black otherwise).
   const [videoReady, setVideoReady] = useState(false);
+  // Phones get a lighter 540p/30fps file with a keyframe every 0.2s, so scrubbing stays smooth.
+  const [isMobile] = useState(
+    () => typeof window !== 'undefined' && window.matchMedia('(max-width: 900px), (pointer: coarse)').matches,
+  );
 
   // iOS Safari won't fetch/decode a video until it has played once, so seeking shows black.
   // Prime it with a muted play/pause, and retry on the first tap if autoplay is blocked (Low Power Mode).
@@ -169,6 +173,13 @@ export const CinematicScrollVideoExperience: React.FC<CinematicScrollVideoExperi
     if (!video || !container) return;
 
     let ctx: gsap.Context | null = null;
+    let pendingTime: number | null = null;
+    const applySeek = () => {
+      if (pendingTime === null) return;
+      if (Math.abs(video.currentTime - pendingTime) > 0.04) video.currentTime = pendingTime;
+      pendingTime = null;
+    };
+    video.addEventListener('seeked', applySeek);
 
     const setupTimeline = () => {
       // loadedmetadata and loadeddata both fire; build the scroll timeline only once.
@@ -200,10 +211,9 @@ export const CinematicScrollVideoExperience: React.FC<CinematicScrollVideoExperi
             ease: 'none',
             duration: duration,
             onUpdate: () => {
-              const target = videoProxy.currentTime;
-              if (Math.abs(video.currentTime - target) > 0.03) {
-                video.currentTime = target;
-              }
+              // Only one seek in flight: queuing a seek per animation frame stalls mobile decoders.
+              pendingTime = videoProxy.currentTime;
+              if (!video.seeking) applySeek();
             },
           },
           0,
@@ -290,6 +300,7 @@ export const CinematicScrollVideoExperience: React.FC<CinematicScrollVideoExperi
     window.addEventListener('resize', handleResize);
 
     return () => {
+      video.removeEventListener('seeked', applySeek);
       window.removeEventListener('resize', handleResize);
       if (ctx) ctx.revert();
       ScrollTrigger.getAll().forEach((st) => {
@@ -313,21 +324,21 @@ export const CinematicScrollVideoExperience: React.FC<CinematicScrollVideoExperi
         {/* FULL-VIEWPORT VIDEO CANVAS */}
         <video
           ref={videoRef}
-          className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none will-change-transform"
+          className="absolute inset-0 w-full h-full object-cover object-center  pointer-events-none"
           playsInline
           muted
           preload="auto"
           poster="/cinematic/homepage-vid-poster.jpg"
           aria-label="SNS Foods cinematic rice journey from Telangana paddies to your home"
         >
-          <source
-            src="/cinematic/homepage-final-vid-h264.mp4"
-            type='video/mp4; codecs="avc1.42E01E, mp4a.40.2"'
-          />
-          <source
-            src="/cinematic/homepage-final-vid.mp4"
-            type='video/mp4; codecs="hvc1"'
-          />
+          {isMobile ? (
+            <source src="/cinematic/homepage-final-vid-mobile.mp4" type="video/mp4" />
+          ) : (
+            <>
+              <source src="/cinematic/homepage-final-vid-h264.mp4" type='video/mp4; codecs="avc1.42E01E"' />
+              <source src="/cinematic/homepage-final-vid.mp4" type='video/mp4; codecs="hvc1"' />
+            </>
+          )}
         </video>
         <img
           src="/cinematic/homepage-vid-poster.jpg"

@@ -486,7 +486,7 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
             {/* Backdrop */}
             <div
               onClick={() => setIsMobileFilterOpen(false)}
-              className="fixed inset-0 bg-slate-900/60 backdrop-blur-xs transition-opacity"
+              className="fixed inset-0 bg-slate-900/92 transition-opacity"
               aria-hidden="true"
             />
 

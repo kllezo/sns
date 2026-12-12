@@ -40,7 +40,7 @@ export const CinematicStoryOverlay: React.FC<CinematicStoryOverlayProps> = ({
         className="fixed inset-0 flex items-center justify-start p-6 sm:p-16 lg:p-24 transition-all duration-300"
         style={heroState}
       >
-        <div className="max-w-xl text-left space-y-6 bg-stone-950/40 p-8 sm:p-10 rounded-3xl backdrop-blur-md border border-amber-900/30">
+        <div className="max-w-xl text-left space-y-6 bg-stone-950/92 p-8 sm:p-10 rounded-3xl border border-amber-900/30">
           <p className="text-xs uppercase tracking-widest text-amber-300 font-semibold">
             Single Variety Telangana Paddy
           </p>
@@ -67,7 +67,7 @@ export const CinematicStoryOverlay: React.FC<CinematicStoryOverlayProps> = ({
             <button
               type="button"
               onClick={onDiscoverStory}
-              className="w-full sm:w-auto h-12 px-7 rounded-full bg-stone-900/60 hover:bg-stone-800/80 backdrop-blur-md text-[#fbf5e9] font-medium text-sm border border-stone-600/60 flex items-center justify-center transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-amber-300"
+              className="w-full sm:w-auto h-12 px-7 rounded-full bg-stone-900/60 hover:bg-stone-800/80 text-[#fbf5e9] font-medium text-sm border border-stone-600/60 flex items-center justify-center transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-amber-300"
             >
               Discover Our Story
             </button>
@@ -80,7 +80,7 @@ export const CinematicStoryOverlay: React.FC<CinematicStoryOverlayProps> = ({
         className="fixed inset-0 flex items-center justify-start p-6 sm:p-16 lg:p-24 transition-all duration-300"
         style={harvestState}
       >
-        <div className="max-w-xl space-y-4 bg-stone-950/40 p-8 rounded-3xl backdrop-blur-md border border-amber-900/30">
+        <div className="max-w-xl space-y-4 bg-stone-950/92 p-8 rounded-3xl border border-amber-900/30">
           <span className="text-xs font-bold text-amber-300 tracking-wider">
             01 — THE HARVEST
           </span>
@@ -98,7 +98,7 @@ export const CinematicStoryOverlay: React.FC<CinematicStoryOverlayProps> = ({
         className="fixed inset-0 flex items-center justify-end p-6 sm:p-16 lg:p-24 transition-all duration-300"
         style={grainState}
       >
-        <div className="max-w-xl space-y-4 bg-stone-950/40 p-8 rounded-3xl backdrop-blur-md border border-amber-900/30 text-right sm:text-left">
+        <div className="max-w-xl space-y-4 bg-stone-950/92 p-8 rounded-3xl border border-amber-900/30 text-right sm:text-left">
           <span className="text-xs font-bold text-amber-300 tracking-wider">
             02 — THE GRAIN
           </span>
@@ -116,7 +116,7 @@ export const CinematicStoryOverlay: React.FC<CinematicStoryOverlayProps> = ({
         className="fixed inset-0 flex items-center justify-start p-6 sm:p-16 lg:p-24 transition-all duration-300"
         style={craftState}
       >
-        <div className="max-w-xl space-y-4 bg-stone-950/40 p-8 rounded-3xl backdrop-blur-md border border-amber-900/30">
+        <div className="max-w-xl space-y-4 bg-stone-950/92 p-8 rounded-3xl border border-amber-900/30">
           <span className="text-xs font-bold text-amber-300 tracking-wider">
             03 — THE CRAFT
           </span>
@@ -134,7 +134,7 @@ export const CinematicStoryOverlay: React.FC<CinematicStoryOverlayProps> = ({
         className="fixed inset-0 flex items-center justify-center p-6 sm:p-12 transition-all duration-300"
         style={tableState}
       >
-        <div className="max-w-2xl text-center space-y-5 bg-stone-950/40 p-8 rounded-3xl backdrop-blur-md border border-amber-900/30">
+        <div className="max-w-2xl text-center space-y-5 bg-stone-950/92 p-8 rounded-3xl border border-amber-900/30">
           <span className="text-xs font-bold text-amber-300 tracking-wider">
             04 — THE TABLE
           </span>

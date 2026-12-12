@@ -414,7 +414,7 @@ export const CheckoutPage: React.FC = () => {
         </div>
 
         {/* Sticky Mobile Checkout Bar (Visible on mobile viewports above bottom nav) */}
-        <div className="fixed bottom-14 left-0 right-0 z-30 bg-white/95 backdrop-blur-md px-4 py-3 border-t border-slate-200/90 shadow-[0_-4px_16px_rgba(0,0,0,0.08)] lg:hidden flex items-center justify-between gap-3 animate-in slide-in-from-bottom duration-200">
+        <div className="fixed bottom-14 left-0 right-0 z-30 bg-white/95 px-4 py-3 border-t border-slate-200/90 shadow-[0_-4px_16px_rgba(0,0,0,0.08)] lg:hidden flex items-center justify-between gap-3 animate-in slide-in-from-bottom duration-200">
           <div>
             <span className="text-[10px] text-slate-500 font-semibold block">Total Amount:</span>
             <span className="text-base font-semibold text-slate-900 font-heading tabular-nums block">
