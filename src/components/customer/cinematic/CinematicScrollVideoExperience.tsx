@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
@@ -123,6 +123,45 @@ export const CinematicScrollVideoExperience: React.FC<CinematicScrollVideoExperi
   const containerRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const chapterRefs = useRef<(HTMLDivElement | null)[]>([]);
+  // Poster stays on top until the video can actually paint frames (iOS shows black otherwise).
+  const [videoReady, setVideoReady] = useState(false);
+
+  // iOS Safari won't fetch/decode a video until it has played once, so seeking shows black.
+  // Prime it with a muted play/pause, and retry on the first tap if autoplay is blocked (Low Power Mode).
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    let primed = false;
+    const markReady = () => {
+      if (video.readyState >= 2) setVideoReady(true);
+    };
+    const prime = () => {
+      if (primed) return;
+      video.muted = true;
+      const p = video.play();
+      if (p && typeof p.then === 'function') {
+        p.then(() => {
+          primed = true;
+          video.pause();
+          markReady();
+          removeGestures();
+        }).catch(() => {
+          /* blocked until a user gesture */
+        });
+      }
+    };
+    const gestures = ['touchend', 'click', 'keydown'] as const;
+    const removeGestures = () => gestures.forEach((g) => window.removeEventListener(g, prime));
+    gestures.forEach((g) => window.addEventListener(g, prime, { passive: true }));
+    const events = ['loadeddata', 'canplay', 'seeked'] as const;
+    events.forEach((e) => video.addEventListener(e, markReady));
+    prime();
+    markReady();
+    return () => {
+      removeGestures();
+      events.forEach((e) => video.removeEventListener(e, markReady));
+    };
+  }, []);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -290,6 +329,12 @@ export const CinematicScrollVideoExperience: React.FC<CinematicScrollVideoExperi
             type='video/mp4; codecs="hvc1"'
           />
         </video>
+        <img
+          src="/cinematic/homepage-vid-poster.jpg"
+          alt=""
+          aria-hidden="true"
+          className={`absolute inset-0 w-full h-full object-cover object-center pointer-events-none transition-opacity duration-500 ${videoReady ? 'opacity-0' : 'opacity-100'}`}
+        />
 
         {/* 
           ======================================================== 
