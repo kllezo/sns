@@ -1,0 +1,1094 @@
+[
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 29,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_storefront_home.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/grocerys",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 28,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_storefront_catalog.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/rice",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 25,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_storefront_rice.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/products/sns-aged-sona-masoori",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 16,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_storefront_product_detail.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/cart",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_storefront_cart.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/checkout",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_storefront_checkout.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/orders",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_storefront_orders.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/account",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_storefront_account.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/login",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_storefront_login.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/admin",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 1,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_admin_dashboard.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/admin/pos",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 9,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_admin_pos.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/admin/products",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 30,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_admin_products.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/admin/products/new",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 4,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_admin_new_product.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/admin/inventory",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 16,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_admin_inventory.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/admin/expiry",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 1,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_admin_expiry.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/admin/orders",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 23,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_admin_orders.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/admin/sales",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 5,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_admin_sales.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/admin/ledger",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 6,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_admin_ledger.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/admin/purchases",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 4,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_admin_purchases.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/admin/customers",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 4,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_admin_customers.png"
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "route": "/admin/analytics",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "viewportWidth": 320,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 10,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/320px_small_admin_analytics.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 29,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_storefront_home.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/grocerys",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 28,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_storefront_catalog.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/rice",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 25,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_storefront_rice.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/products/sns-aged-sona-masoori",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 16,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_storefront_product_detail.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/cart",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_storefront_cart.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/checkout",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_storefront_checkout.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/orders",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_storefront_orders.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/account",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_storefront_account.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/login",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_storefront_login.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/admin",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 1,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_admin_dashboard.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/admin/pos",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 9,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_admin_pos.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/admin/products",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 30,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_admin_products.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/admin/products/new",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 4,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_admin_new_product.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/admin/inventory",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 16,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_admin_inventory.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/admin/expiry",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 1,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_admin_expiry.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/admin/orders",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 23,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_admin_orders.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/admin/sales",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 5,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_admin_sales.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/admin/ledger",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 6,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_admin_ledger.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/admin/purchases",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 4,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_admin_purchases.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/admin/customers",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 4,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_admin_customers.png"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "route": "/admin/analytics",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 360,
+    "viewportWidth": 360,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 10,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/360px_android_admin_analytics.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 29,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_storefront_home.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/grocerys",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 28,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_storefront_catalog.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/rice",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 25,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_storefront_rice.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/products/sns-aged-sona-masoori",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 16,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_storefront_product_detail.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/cart",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_storefront_cart.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/checkout",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_storefront_checkout.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/orders",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_storefront_orders.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/account",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_storefront_account.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/login",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_storefront_login.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/admin",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 1,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_admin_dashboard.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/admin/pos",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 9,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_admin_pos.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/admin/products",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 30,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_admin_products.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/admin/products/new",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 4,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_admin_new_product.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/admin/inventory",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 16,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_admin_inventory.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/admin/expiry",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 1,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_admin_expiry.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/admin/orders",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 23,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_admin_orders.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/admin/sales",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 5,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_admin_sales.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/admin/ledger",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 6,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_admin_ledger.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/admin/purchases",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 4,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_admin_purchases.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/admin/customers",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 4,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_admin_customers.png"
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/admin/analytics",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 390,
+    "viewportWidth": 390,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 10,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/390px_iphone14_admin_analytics.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 29,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_storefront_home.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/grocerys",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 28,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_storefront_catalog.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/rice",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 25,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_storefront_rice.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/products/sns-aged-sona-masoori",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 16,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_storefront_product_detail.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/cart",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_storefront_cart.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/checkout",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_storefront_checkout.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/orders",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_storefront_orders.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/account",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_storefront_account.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/login",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 8,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_storefront_login.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/admin",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 1,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_admin_dashboard.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/admin/pos",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 9,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_admin_pos.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/admin/products",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 30,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_admin_products.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/admin/products/new",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 4,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_admin_new_product.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/admin/inventory",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 16,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_admin_inventory.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/admin/expiry",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 1,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_admin_expiry.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/admin/orders",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 23,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_admin_orders.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/admin/sales",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 5,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_admin_sales.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/admin/ledger",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 6,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_admin_ledger.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/admin/purchases",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 4,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_admin_purchases.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/admin/customers",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 4,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_admin_customers.png"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "route": "/admin/analytics",
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 430,
+    "viewportWidth": 430,
+    "overflowingElements": [],
+    "smallTapTargetsCount": 10,
+    "screenshotPath": "/Users/praneethchavana/Documents/sns/audit-results/430px_iphoneMax_admin_analytics.png"
+  }
+]

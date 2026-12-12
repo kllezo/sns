@@ -1,0 +1,143 @@
+1
+00:00:15,511 --> 00:00:21,719
+This is the homepage. The video plays as you scroll, and the captions tell the story in six short chapters.
+
+2
+00:00:21,719 --> 00:00:30,735
+From the paddy field, to sorting and milling, to ageing, and finally your kitchen.
+
+3
+00:00:30,735 --> 00:00:39,555
+Reminder: this video is a rough placeholder. The final version will be reshot in full quality.
+
+4
+00:00:39,555 --> 00:00:45,067
+Below the video is the store. Categories show live product counts, and empty aisles are hidden.
+
+5
+00:00:45,067 --> 00:00:49,568
+The client's own aged rice gets its own row.
+
+6
+00:00:49,568 --> 00:00:54,267
+A short story section explains the mill: ageing, no polishing, traceable batches.
+
+7
+00:00:54,267 --> 00:00:57,866
+Let’s shop like a customer. The Shop page lists every product.
+
+8
+00:00:57,866 --> 00:01:01,464
+Filters for brand, offers, stock and category sit on the left.
+
+9
+00:01:01,464 --> 00:01:05,062
+Each product card shows pack sizes, price, MRP and the saving.
+
+10
+00:01:05,062 --> 00:01:12,181
+Tapping Add opens the pack sizes. Each pack has its own price and stock.
+
+11
+00:01:12,181 --> 00:01:19,498
+Checkout asks only for what delivery needs: name, phone and address.
+
+12
+00:01:19,498 --> 00:01:23,792
+Customers choose a delivery slot and pay by UPI, card or cash on delivery.
+
+13
+00:01:23,792 --> 00:01:29,264
+The order summary shows MRP, savings and free delivery above ₹499.
+
+14
+00:01:29,264 --> 00:01:34,776
+The order is placed with an invoice number. A customer record is created from the phone number.
+
+15
+00:01:34,776 --> 00:01:38,025
+Now the back office, which the shop owner and staff use.
+
+16
+00:01:38,025 --> 00:01:43,421
+Staff sign in first. Owners, managers and counter staff each see only what their role allows.
+
+17
+00:01:43,421 --> 00:01:48,817
+The dashboard shows revenue, gross profit, stock value and money owed by wholesale customers.
+
+18
+00:01:48,817 --> 00:01:52,647
+Alerts flag items below minimum stock and batches close to expiry.
+
+19
+00:01:52,647 --> 00:01:58,224
+Orders & delivery. The website order we just placed is already here.
+
+20
+00:01:58,224 --> 00:02:03,563
+Staff open an order and move it along: confirm, pack, ship and deliver, with courier labels.
+
+21
+00:02:03,563 --> 00:02:12,646
+Point of sale, for the shop counter. Works with a barcode scanner or by tapping products.
+
+22
+00:02:12,646 --> 00:02:17,305
+Pick a payment method and complete the sale. Stock updates instantly.
+
+23
+00:02:17,305 --> 00:02:21,480
+Every counter sale prints an 80 mm thermal receipt.
+
+24
+00:02:21,480 --> 00:02:27,461
+Products: every item with its pack sizes, prices, stock and whether it shows in the store.
+
+25
+00:02:27,461 --> 00:02:31,175
+Products can be marked sold out or hidden without deleting them.
+
+26
+00:02:31,175 --> 00:02:35,411
+Stock shows quantities on hand, low-stock items and every stock movement.
+
+27
+00:02:35,411 --> 00:02:43,166
+Manual adjustments always need a reason, so the history stays honest.
+
+28
+00:02:43,166 --> 00:02:48,928
+Expiry lists batches by best-before date, so the oldest stock is sold first.
+
+29
+00:02:48,928 --> 00:02:54,893
+The reorder planner looks at the last 30 days of sales and suggests what to buy before stock runs out.
+
+30
+00:02:54,893 --> 00:03:04,687
+Quantities can be edited. One click raises a purchase order with the supplier.
+
+31
+00:03:04,687 --> 00:03:10,024
+It appears in Purchases. When goods arrive, staff receive them in batches with expiry dates.
+
+32
+00:03:10,024 --> 00:03:16,408
+Customers & credit: wholesale buyers with credit limits, balances and a full payment ledger.
+
+33
+00:03:16,408 --> 00:03:22,575
+Sales & invoices: every sale from the counter, the website and wholesale, with printable GST invoices.
+
+34
+00:03:22,575 --> 00:03:32,675
+Profit & loss by period, channel, brand and category, with CSV export.
+
+35
+00:03:32,675 --> 00:03:38,842
+The activity log puts every stock movement, sale, order and purchase on one timeline.
+
+36
+00:03:38,842 --> 00:03:44,792
+Press ⌘K anywhere in the back office to jump to any page, product, customer or order.

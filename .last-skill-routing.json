@@ -1,0 +1,14 @@
+{
+  "task": "React TypeScript admin layout scrolling sticky sidebar product availability variants units role based login",
+  "selectedSkills": [
+    "react-nextjs-development",
+    "react-flow-node-ts",
+    "react-patterns",
+    "vercel-react-view-transitions",
+    "fp-react"
+  ],
+  "reason": "Project context: [package.json, tsconfig.json, vite.config.ts, supabase/] | Detected technologies: react, typescript | Task intent: frontend, security",
+  "timestamp": "2026-10-11T09:41:32.554Z",
+  "projectDirectory": "/Users/praneethchavana/Documents/sns",
+  "status": "selected"
+}
